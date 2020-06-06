@@ -2,7 +2,7 @@
 
 `CompileFromFileAsync()` uses `CompileFromStreamAsync()` internally and manages the lifecycle of the `StreamReader`, disposing it when reading the file has completed.
 
-```
+```cs
 public void CompileFromFileSample()
 {
     RazorEngine razorEngine = new RazorEngine();
@@ -18,7 +18,7 @@ public void CompileFromFileSample()
 
 The only caveat to using `CompileFromStreamAsync()` is that the position of the underlying Stream will be set to 0 (zero) and the buffer cleared.
 
-```
+```cs
 public void CompileFromStreamSample()
 {
     using (streamReader = new StreamReader(@"C:\MyTemplate.cshtml"))
@@ -35,8 +35,8 @@ public void CompileFromStreamSample()
 
 ## Code flow
 
-```
-razorEngine.CompileFromFileAsync(string fileName, ...) > 
-    razorEngine.CompileFromStreamAsync(StreamReader streamReader, ...) > 
+```cs
+razorEngine.CompileFromFileAsync(string fileName, ...)
+    razorEngine.CompileFromStreamAsync(StreamReader streamReader, ...) 
         razorEngine.CompileAsync(string contennt, ...)
 ```
