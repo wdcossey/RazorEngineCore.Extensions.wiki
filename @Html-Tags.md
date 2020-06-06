@@ -14,32 +14,32 @@ Current supported tags:
 
 Input: 
 
-```
+```cs
 @Html.Raw("<div>string</div>")   
 ```
 Output:
-```
+```html
 <div>string</div> 
 ```
 
 ## @Html.Encode()
 
 Input: 
-```
+```cs
 @Html.Encode("<div>string</div>")   
 ```
 Output:
-```
+```html
 &amp;lt;div&amp;gt;string&amp;lt;/div&amp;gt;
 ```
 
 ## @Html.AttributeEncode()
 
 Input: 
-```
+```cs
 @Html.AttributeEncode("<div>string</div>")   
 ```
 Output:
-```
+```html
 &amp;lt;div&gt;string&amp;lt;/div&gt;
 ```
