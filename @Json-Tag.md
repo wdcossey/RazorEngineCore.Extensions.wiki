@@ -1,3 +1,7 @@
+|Required Version|
+|---|
+|`0.2.x`|
+
 `RazorEngineCore.Extensions` supports `@Json` tags using a custom `RazorEngineCoreJsonWriter` class.
 
 `RazorEngineCoreJsonWriter` like `AspNetCore` uses `System.Text.Json.JsonSerializer` for JSON serialization, this is to ensure the same behaviour as Razor Pages in AspNetCore and to reduce dependencies (w/o the need for `Newtonsoft.Json`).
@@ -38,7 +42,7 @@ PropertyNameCaseInsensitive : false;
 
 ### Global Configuration: 
 
-You can configure the `RazorEngineCoreJsonWriter` for the entire scope of your template.
+You can configure the `@Json` settings for the entire scope of your template.
 
 ```cs
 @inherits RazorEngineCore.RazorEngineCorePageModel
@@ -56,7 +60,7 @@ You can configure the `RazorEngineCoreJsonWriter` for the entire scope of your t
 
 ### In-Line Configuration:
 
-All settings will inherit the Global defaults unless specified in the parameters.
+Alternatively you can use in-line settings, these will inherit the Global/Defaults unless specified in the parameters.
 
 ```cs
 @Json.Serialize(new { Title = "My Title" }, 
@@ -71,7 +75,7 @@ All settings will inherit the Global defaults unless specified in the parameters
 
 ### Mixed Configuration:
 
-Configuration can also be mixed.
+`@json` configuration can also be mixed between `global` and `in-line`.
 
 ```cs
 @inherits RazorEngineCore.RazorEngineCorePageModel
