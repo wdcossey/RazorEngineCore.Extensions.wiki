@@ -37,7 +37,7 @@ public async Task RunAsyncSample()
 
 ```cs
     // w/o RazorEngineCore.Extensions
-    string result = template.Run(instance =>
+    string result = await template.RunAsync(instance =>
     {
         instance.Model = model; 
     });
