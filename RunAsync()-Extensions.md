@@ -1,5 +1,13 @@
 ## RunAsync()
 
+### Current extension methods
+```cs
+Run(object model = null)
+RunAsync(object model = null)
+Run<TModel>(TModel model = null)
+RunAsync<TModel>(TModel model = null)
+```
+
 ### Setup
 
 ```cs
