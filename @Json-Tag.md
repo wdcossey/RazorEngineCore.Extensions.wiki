@@ -96,15 +96,15 @@ Alternatively you can use in-line settings, these will inherit the Global/Defaul
     @Json.Serialize(jsonObject, 
         allowTrailingCommas: false,
         ignoreNullValue: true,
-        maxDepth = 32,
-        writeIndented = true)
+        maxDepth: 32,
+        writeIndented: true)
 </code>
 
 <code>
     @Json.Serialize(jsonObject, 
         defaultBufferSize: 4 * 1024,
         ignoreReadOnlyProperties: true,
-        propertyNameCaseInsensitive = false,
-        writeIndented = false)
+        propertyNameCaseInsensitive: false,
+        writeIndented: false)
 </code>
 ```
